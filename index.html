@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Image Gallery </title>
+    <link rel="stylesheet" href="./style.css">
+    
+</head>
+
+
+
+<body>
+
+<!-- <h1 style="text-align: center;"> Image Gallery </h1> -->
+
+    <div class="container">
+        <img src="./images/PicOne.webp"  class="Image-Gallery"  width="600px" height="400px" onclick="OpenImage(0)"/>
+        <img src="./images/PicTwo.webp" class="Image-Gallery" width="600px" height="400px" onclick="OpenImage(1)"/>
+        <img src="./images/PicThree.webp" class="Image-Gallery" width="600px" height="400px" onclick="OpenImage(2)"/>
+        <img src="./images/PicFour.webp" class="Image-Gallery" width="600px" height="400px" onclick="OpenImage(3)"/>
+        <img src="./images/PicFive.webp" class="Image-Gallery" width="600px" height="400px" onclick="OpenImage(4)"/>
+    </div>
+
+    <div id="Image-Box">
+
+        
+            <span class="Cross" onclick="CloseImage()">x</span>
+            <button class="Previous" onclick="NextImage(-1)">&#10094;</button>
+
+            <img id="SlideImg" width="600px" height="400px"/>
+            <button class="Next" onclick="NextImage(1)">&#10095;</button>
+      
+
+    </div>
+
+    <script src="./script.js"></script>
+    
+</body>
+</html>
